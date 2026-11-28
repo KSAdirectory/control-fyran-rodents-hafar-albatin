@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/control-fyran-rodents-hafar-albatin/sitemap.xml
